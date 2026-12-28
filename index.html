@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="鹿児島県阿久根市本町のよつば薬局。処方せん調剤をはじめ、在宅訪問・訪問服薬指導、施設へのお薬のお届け、健康相談、一般用医薬品の販売を行っています。">
+<title>よつば薬局｜鹿児島県阿久根市</title>
+<style>
+:root{--green:#367b57;--deep:#24563d;--mint:#edf6ef;--pale:#f7faf7;--ink:#26352c;--muted:#68766d;--line:#dce8df;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;line-height:1.85;background:#fff}
+a{color:inherit}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.head{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.mark{width:43px;height:43px;border-radius:50% 50% 45% 45%;background:var(--mint);display:grid;place-items:center;color:var(--green);font-size:25px}
+.brand strong{display:block;font-size:22px;letter-spacing:.08em;color:var(--deep)}.brand small{display:block;font-size:10px;letter-spacing:.16em;color:var(--muted);margin-top:-5px}
+nav{display:flex;gap:23px;font-size:13px}nav a{text-decoration:none;color:#46584b}nav a:hover{color:var(--green)}
+.header-tel{font-weight:700;color:var(--deep);text-decoration:none;white-space:nowrap}
+.hero{background:linear-gradient(110deg,#f2f8f2 0%,#f8fbf7 58%,#e5f1e7 100%);overflow:hidden}
+.hero-inner{min-height:470px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;padding-top:50px;padding-bottom:50px}
+.eyebrow{color:var(--green);font-weight:700;letter-spacing:.16em;font-size:12px}
+h1{font-size:clamp(32px,4.6vw,52px);line-height:1.45;letter-spacing:.04em;color:var(--deep);margin:13px 0 18px}
+.hero p{font-size:16px;color:#526359;max-width:560px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 23px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px}
+.btn.primary{background:var(--green);color:#fff}.btn.outline{border:1px solid var(--green);color:var(--deep);background:#fff}
+.hero-art{min-height:310px;display:grid;place-items:center;position:relative}
+.circle{width:min(330px,80vw);aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.7);display:grid;place-items:center;box-shadow:0 18px 50px rgba(54,123,87,.10)}
+.plant{font-size:120px;color:var(--green);line-height:1}.circle span{display:block;text-align:center;color:var(--deep);font-size:14px;letter-spacing:.2em;margin-top:10px}
+.leaf{position:absolute;color:#8db99a;font-size:38px}.l1{top:20px;left:8%}.l2{bottom:25px;right:8%;font-size:48px}
+.notice{background:var(--deep);color:#fff}.notice .wrap{padding:15px 0;display:flex;gap:18px;align-items:center;font-size:13px}.notice b{color:#d6eedb;white-space:nowrap}
+section{padding:76px 0}.section-head{text-align:center;margin-bottom:38px}.section-head .eyebrow{margin-bottom:5px}.section-head h2{font-size:30px;color:var(--deep);margin:0 0 8px}.section-head p{color:var(--muted);margin:0;font-size:14px}
+.intro{background:#fff}.intro-card{max-width:850px;margin:auto;padding:36px 42px;background:var(--pale);border:1px solid var(--line);border-radius:18px}.intro-card p{margin:0 0 16px}.intro-card p:last-child{margin-bottom:0}.signature{text-align:right;color:var(--deep);font-weight:700;margin-top:25px!important}
+.services{background:var(--pale)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.service{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px 20px}.service .num{color:#8bb79a;font-size:12px;font-weight:700;letter-spacing:.12em}.service h3{color:var(--deep);font-size:17px;margin:8px 0}.service p{font-size:13px;color:var(--muted);margin:0}
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.promise article{padding:24px;border-radius:14px;background:var(--mint);text-align:center}.promise strong{display:block;color:var(--deep);font-size:17px;margin-bottom:7px}.promise p{font-size:13px;color:var(--muted);margin:0}
+.hours{background:var(--pale)}.table-wrap{max-width:850px;margin:auto;overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;min-width:560px;text-align:center;font-size:14px}th,td{padding:16px 10px;border-bottom:1px solid var(--line)}thead th{background:#eaf4ec;color:var(--deep)}tbody th{text-align:left;padding-left:24px;color:#405447;background:#fbfdfb}tr:last-child th,tr:last-child td{border-bottom:0}.open{color:var(--green);font-weight:700}.closed{color:#a0aaa3}.hours-note{max-width:850px;margin:16px auto 0;color:var(--muted);font-size:13px}
+.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.info{border-top:2px solid var(--green)}.info-row{display:grid;grid-template-columns:110px 1fr;padding:15px 5px;border-bottom:1px solid var(--line);font-size:14px}.info-row dt{font-weight:700;color:var(--deep)}.info-row dd{margin:0}.mapbox{background:var(--mint);border-radius:16px;min-height:250px;display:grid;place-items:center;text-align:center;padding:25px;color:var(--deep)}.mapbox p{font-size:13px;color:var(--muted)}
+.contact{background:var(--deep);color:#fff;text-align:center;padding:60px 0}.contact h2{font-size:28px;margin:0 0 8px}.contact p{color:#dcebe0;margin:0 0 22px}.contact .btn{background:#fff;color:var(--deep);font-size:18px;padding:14px 30px}.contact small{display:block;margin-top:12px;color:#dcebe0}
+footer{background:#183e2b;color:#d8e7dc;padding:25px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none}.hero-inner{grid-template-columns:1fr;text-align:center;padding-top:45px}.hero p{margin-left:auto;margin-right:auto}.actions{justify-content:center}.hero-art{min-height:230px}.circle{width:220px}.plant{font-size:85px}.cards{grid-template-columns:repeat(2,1fr)}.access-grid{grid-template-columns:1fr}.promise{grid-template-columns:1fr}.intro-card{padding:25px 22px}}
+@media(max-width:460px){.wrap{width:min(100% - 28px,1100px)}.head{height:66px}.brand strong{font-size:19px}.header-tel{font-size:13px}.hero-inner{min-height:auto}.hero-art{min-height:190px}.circle{width:180px}.plant{font-size:70px}.section-head h2{font-size:25px}section{padding:56px 0}.cards{grid-template-columns:1fr}.notice .wrap{align-items:flex-start;gap:8px;flex-direction:column}.info-row{grid-template-columns:90px 1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap head">
+<a class="brand" href="#top"><span class="mark">♧</span><span><strong>よつば薬局</strong><small>YOTSUBA PHARMACY</small></span></a>
+<nav><a href="#about">薬局について</a><a href="#service">サービス</a><a href="#hours">営業時間</a><a href="#access">アクセス</a></nav>
+<a class="header-tel" href="tel:0996794331">☎ 0996-79-4331</a>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap hero-inner">
+<div><div class="eyebrow">YOUR NEIGHBORHOOD PHARMACY</div><h1>地域の皆さまに、<br>安心と健康を。</h1>
+<p>よつば薬局は、鹿児島県阿久根市本町にある地域の薬局です。お薬のことから日々の健康のことまで、皆さまに寄り添い、丁寧にお手伝いいたします。</p>
+<div class="actions"><a class="btn primary" href="tel:0996794331">お電話でのお問い合わせ</a><a class="btn outline" href="#access">アクセスを見る</a></div></div>
+<div class="hero-art"><span class="leaf l1">✦</span><div class="circle"><div><div class="plant">☘</div><span>地域とともに、健やかな毎日を。</span></div></div><span class="leaf l2">✧</span></div>
+</div></div>
+<div class="notice"><div class="wrap"><b>お知らせ</b><span>日曜・祝日等は休業日です。地域輪番制により休日当番を行う場合があります。ご利用前にお電話でご確認ください。</span></div></div>
+<section class="intro" id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">ABOUT US</div><h2>よつば薬局について</h2><p>一人ひとりに向き合う、身近なかかりつけ薬局を目指して。</p></div>
+<div class="intro-card">
+<p>皆さま、こんにちは。よつば薬局です。</p>
+<p>私たちは、地域の皆さまが安心して毎日を過ごせるよう、お薬に関するご相談はもちろん、日々の健康に関するお悩みにも丁寧に対応することを大切にしています。</p>
+<p>平成25年8月1日の開局以来、地域の皆さまの健康を支える身近な薬局として、一人ひとりに寄り添った丁寧な対応を大切にしてまいりました。</p>
+<p>お薬について気になることや、健康面で不安なことがございましたら、どうぞお気軽にご相談ください。これからも地域に根ざした薬局として、皆さまのお役に立てるよう努めてまいります。</p>
+<p class="signature">よつば薬局<br>管理薬剤師　代表者　濱田義之</p>
+</div></div></section>
+<section class="services" id="service"><div class="wrap"><div class="section-head"><div class="eyebrow">OUR SERVICES</div><h2>サービスのご案内</h2><p>お薬と健康について、幅広くご相談いただけます。</p></div>
+<div class="cards">
+<article class="service"><span class="num">01 / MEDICATION</span><h3>お薬のご相談</h3><p>処方されたお薬の飲み方や使い方、気になることなど、お薬に関するご相談を承ります。</p></article>
+<article class="service"><span class="num">02 / HOME CARE</span><h3>在宅訪問・訪問服薬指導</h3><p>ご自宅で療養されている方へ訪問し、お薬の管理や服薬についてサポートします。</p></article>
+<article class="service"><span class="num">03 / FACILITY</span><h3>施設へのお薬のお届け</h3><p>施設で療養されている方のお薬について、ご相談のうえ施設への配達に対応します。</p></article>
+<article class="service"><span class="num">04 / HEALTH</span><h3>健康相談・一般用医薬品</h3><p>日々の健康に関するご相談や、一般用医薬品の販売を行っています。</p></article>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">OUR COMMITMENT</div><h2>大切にしていること</h2></div>
+<div class="promise"><article><strong>丁寧にお話を伺います</strong><p>お一人おひとりのお話を大切にし、わかりやすい説明を心がけます。</p></article><article><strong>地域に根ざした薬局</strong><p>地域の皆さまの身近な相談先として、日々の健康を支えます。</p></article><article><strong>在宅での療養もサポート</strong><p>訪問服薬指導などを通じて、ご自宅や施設での療養をお手伝いします。</p></article></div></div></section>
+<section class="hours" id="hours"><div class="wrap"><div class="section-head"><div class="eyebrow">OPENING HOURS</div><h2>営業時間</h2><p>ご来局の際は、営業時間をご確認ください。</p></div>
+<div class="table-wrap"><table><thead><tr><th>曜日</th><th>営業時間</th></tr></thead><tbody>
+<tr><th>月・火・水・金</th><td class="open">9:00〜18:00</td></tr>
+<tr><th>木・土</th><td class="open">9:00〜13:00</td></tr>
+<tr><th>日曜・祝日</th><td class="closed">休業</td></tr>
+</tbody></table></div>
+<p class="hours-note">【定休日】日曜・祝日、8月13日〜15日、12月29日〜1月3日<br>※地域輪番制による休日当番を行う場合があります。休日当番の有無は、お電話等で事前にご確認ください。</p>
+</div></section>
+<section id="access"><div class="wrap"><div class="section-head"><div class="eyebrow">ACCESS</div><h2>薬局情報・アクセス</h2><p>ご不明な点は、お電話でお問い合わせください。</p></div>
+<div class="access-grid"><dl class="info">
+<div class="info-row"><dt>薬局名</dt><dd>よつば薬局</dd></div>
+<div class="info-row"><dt>所在地</dt><dd>〒899-1621<br>鹿児島県阿久根市本町75-3</dd></div>
+<div class="info-row"><dt>電話番号</dt><dd><a href="tel:0996794331">0996-79-4331</a></dd></div>
+<div class="info-row"><dt>開局日</dt><dd>平成25年8月1日</dd></div>
+<div class="info-row"><dt>代表者</dt><dd>濱田義之</dd></div>
+</dl>
+<div class="mapbox"><div><strong>よつば薬局</strong><p>鹿児島県阿久根市本町75-3</p><a class="btn outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=鹿児島県阿久根市本町75-3">Googleマップで場所を確認</a></div></div>
+</div></div></section>
+<div class="contact"><div class="wrap"><h2>お薬・健康のこと、お気軽にご相談ください。</h2><p>よつば薬局へのお問い合わせはこちら</p><a class="btn" href="tel:0996794331">☎ 0996-79-4331</a><small>営業時間：月〜水・金 9:00〜18:00 ／ 木・土 9:00〜13:00</small></div></div>
+</main>
+<footer><div class="wrap foot"><span>© よつば薬局</span><span>鹿児島県阿久根市本町75-3　TEL 0996-79-4331</span></div></footer>
+</body></html>
